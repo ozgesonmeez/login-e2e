@@ -51,3 +51,4 @@ export default function Login() {
     </form>
   );
 }
+console.log("login updated");
